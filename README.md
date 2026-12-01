@@ -47,8 +47,11 @@ PORT=3000 node .next/standalone/server.js   # http://localhost:3000
 docker compose up -d --build   # сборка образа и запуск в фоне
 ```
 
-Сайт будет доступен по адресу <http://127.0.0.1:3200> (порт открыт только на
-localhost). Состояние контейнера и healthcheck: `docker compose ps`.
+Сайт будет доступен по адресу <http://192.168.1.120:3200>. Порт открыт только на
+сетевом интерфейсе с IP `192.168.1.120`: этот адрес должен быть у хоста, иначе
+`docker compose up` завершится ошибкой bind. Если у хоста другой IP, поправьте
+строку `ports` в `docker-compose.yml`. Состояние контейнера и healthcheck:
+`docker compose ps`.
 
 Остановка:
 
