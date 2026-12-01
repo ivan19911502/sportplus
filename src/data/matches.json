@@ -1,0 +1,266 @@
+[
+  {
+    "id": "m01",
+    "round": 1,
+    "date": "2026-10-31T14:00:00+03:00",
+    "homeTeamId": "t1",
+    "awayTeamId": "t8",
+    "status": "played",
+    "homeScore": 2,
+    "awayScore": 1
+  },
+  {
+    "id": "m02",
+    "round": 1,
+    "date": "2026-10-31T16:00:00+03:00",
+    "homeTeamId": "t7",
+    "awayTeamId": "t2",
+    "status": "played",
+    "homeScore": 0,
+    "awayScore": 0
+  },
+  {
+    "id": "m03",
+    "round": 1,
+    "date": "2026-10-31T18:00:00+03:00",
+    "homeTeamId": "t3",
+    "awayTeamId": "t6",
+    "status": "played",
+    "homeScore": 3,
+    "awayScore": 1
+  },
+  {
+    "id": "m04",
+    "round": 1,
+    "date": "2026-10-31T20:00:00+03:00",
+    "homeTeamId": "t5",
+    "awayTeamId": "t4",
+    "status": "played",
+    "homeScore": 1,
+    "awayScore": 2
+  },
+  {
+    "id": "m05",
+    "round": 2,
+    "date": "2026-11-07T14:00:00+03:00",
+    "homeTeamId": "t7",
+    "awayTeamId": "t1",
+    "status": "played",
+    "homeScore": 1,
+    "awayScore": 1
+  },
+  {
+    "id": "m06",
+    "round": 2,
+    "date": "2026-11-07T16:00:00+03:00",
+    "homeTeamId": "t8",
+    "awayTeamId": "t6",
+    "status": "played",
+    "homeScore": 2,
+    "awayScore": 0
+  },
+  {
+    "id": "m07",
+    "round": 2,
+    "date": "2026-11-07T18:00:00+03:00",
+    "homeTeamId": "t5",
+    "awayTeamId": "t2",
+    "status": "played",
+    "homeScore": 0,
+    "awayScore": 1
+  },
+  {
+    "id": "m08",
+    "round": 2,
+    "date": "2026-11-07T20:00:00+03:00",
+    "homeTeamId": "t3",
+    "awayTeamId": "t4",
+    "status": "played",
+    "homeScore": 4,
+    "awayScore": 2
+  },
+  {
+    "id": "m09",
+    "round": 3,
+    "date": "2026-11-14T14:00:00+03:00",
+    "homeTeamId": "t1",
+    "awayTeamId": "t6",
+    "status": "played",
+    "homeScore": 1,
+    "awayScore": 0
+  },
+  {
+    "id": "m10",
+    "round": 3,
+    "date": "2026-11-14T16:00:00+03:00",
+    "homeTeamId": "t5",
+    "awayTeamId": "t7",
+    "status": "played",
+    "homeScore": 2,
+    "awayScore": 2
+  },
+  {
+    "id": "m11",
+    "round": 3,
+    "date": "2026-11-14T18:00:00+03:00",
+    "homeTeamId": "t8",
+    "awayTeamId": "t4",
+    "status": "played",
+    "homeScore": 0,
+    "awayScore": 3
+  },
+  {
+    "id": "m12",
+    "round": 3,
+    "date": "2026-11-14T20:00:00+03:00",
+    "homeTeamId": "t3",
+    "awayTeamId": "t2",
+    "status": "played",
+    "homeScore": 3,
+    "awayScore": 0
+  },
+  {
+    "id": "m13",
+    "round": 4,
+    "date": "2026-11-21T14:00:00+03:00",
+    "homeTeamId": "t5",
+    "awayTeamId": "t1",
+    "status": "played",
+    "homeScore": 2,
+    "awayScore": 1
+  },
+  {
+    "id": "m14",
+    "round": 4,
+    "date": "2026-11-21T16:00:00+03:00",
+    "homeTeamId": "t6",
+    "awayTeamId": "t4",
+    "status": "played",
+    "homeScore": 1,
+    "awayScore": 1
+  },
+  {
+    "id": "m15",
+    "round": 4,
+    "date": "2026-11-21T18:00:00+03:00",
+    "homeTeamId": "t3",
+    "awayTeamId": "t7",
+    "status": "played",
+    "homeScore": 0,
+    "awayScore": 2
+  },
+  {
+    "id": "m16",
+    "round": 4,
+    "date": "2026-11-21T20:00:00+03:00",
+    "homeTeamId": "t8",
+    "awayTeamId": "t2",
+    "status": "played",
+    "homeScore": 3,
+    "awayScore": 2
+  },
+  {
+    "id": "m17",
+    "round": 5,
+    "date": "2026-11-28T14:00:00+03:00",
+    "homeTeamId": "t1",
+    "awayTeamId": "t4",
+    "status": "played",
+    "homeScore": 1,
+    "awayScore": 0
+  },
+  {
+    "id": "m18",
+    "round": 5,
+    "date": "2026-11-28T16:00:00+03:00",
+    "homeTeamId": "t3",
+    "awayTeamId": "t5",
+    "status": "played",
+    "homeScore": 2,
+    "awayScore": 3
+  },
+  {
+    "id": "m19",
+    "round": 5,
+    "date": "2026-11-28T18:00:00+03:00",
+    "homeTeamId": "t6",
+    "awayTeamId": "t2",
+    "status": "played",
+    "homeScore": 1,
+    "awayScore": 1
+  },
+  {
+    "id": "m20",
+    "round": 5,
+    "date": "2026-11-28T20:00:00+03:00",
+    "homeTeamId": "t8",
+    "awayTeamId": "t7",
+    "status": "played",
+    "homeScore": 2,
+    "awayScore": 0
+  },
+  {
+    "id": "m21",
+    "round": 6,
+    "date": "2026-12-05T14:00:00+03:00",
+    "homeTeamId": "t3",
+    "awayTeamId": "t1",
+    "status": "scheduled"
+  },
+  {
+    "id": "m22",
+    "round": 6,
+    "date": "2026-12-05T16:00:00+03:00",
+    "homeTeamId": "t4",
+    "awayTeamId": "t2",
+    "status": "scheduled"
+  },
+  {
+    "id": "m23",
+    "round": 6,
+    "date": "2026-12-05T18:00:00+03:00",
+    "homeTeamId": "t8",
+    "awayTeamId": "t5",
+    "status": "scheduled"
+  },
+  {
+    "id": "m24",
+    "round": 6,
+    "date": "2026-12-05T20:00:00+03:00",
+    "homeTeamId": "t6",
+    "awayTeamId": "t7",
+    "status": "scheduled"
+  },
+  {
+    "id": "m25",
+    "round": 7,
+    "date": "2026-12-12T14:00:00+03:00",
+    "homeTeamId": "t1",
+    "awayTeamId": "t2",
+    "status": "scheduled"
+  },
+  {
+    "id": "m26",
+    "round": 7,
+    "date": "2026-12-12T16:00:00+03:00",
+    "homeTeamId": "t8",
+    "awayTeamId": "t3",
+    "status": "scheduled"
+  },
+  {
+    "id": "m27",
+    "round": 7,
+    "date": "2026-12-12T18:00:00+03:00",
+    "homeTeamId": "t4",
+    "awayTeamId": "t7",
+    "status": "scheduled"
+  },
+  {
+    "id": "m28",
+    "round": 7,
+    "date": "2026-12-12T20:00:00+03:00",
+    "homeTeamId": "t6",
+    "awayTeamId": "t5",
+    "status": "scheduled"
+  }
+]

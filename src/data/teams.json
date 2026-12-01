@@ -1,0 +1,58 @@
+[
+  {
+    "id": "t1",
+    "slug": "zenit-severny",
+    "name": "Зенит-Северный",
+    "city": "Северск",
+    "founded": 1998
+  },
+  {
+    "id": "t2",
+    "slug": "volna",
+    "name": "Волна",
+    "city": "Приморск",
+    "founded": 2003
+  },
+  {
+    "id": "t3",
+    "slug": "metallurg-stal",
+    "name": "Металлург-Сталь",
+    "city": "Сталегорск",
+    "founded": 1985
+  },
+  {
+    "id": "t4",
+    "slug": "berkut",
+    "name": "Беркут",
+    "city": "Орлов",
+    "founded": 2010
+  },
+  {
+    "id": "t5",
+    "slug": "lokomotiv-uzlovoy",
+    "name": "Локомотив-Узловой",
+    "city": "Узловск",
+    "founded": 1979
+  },
+  {
+    "id": "t6",
+    "slug": "rassvet",
+    "name": "Рассвет",
+    "city": "Зареченск",
+    "founded": 2015
+  },
+  {
+    "id": "t7",
+    "slug": "kedr",
+    "name": "Кедр",
+    "city": "Таёжный",
+    "founded": 2001
+  },
+  {
+    "id": "t8",
+    "slug": "start-luch",
+    "name": "Старт-Луч",
+    "city": "Лучегорск",
+    "founded": 1992
+  }
+]
