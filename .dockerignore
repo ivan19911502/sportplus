@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+*.log
+.env*
+coverage
+Dockerfile
+docker-compose.yml
+*.tsbuildinfo
